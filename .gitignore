@@ -1,0 +1,21 @@
+# Ignore node_modules di frontend dan backend
+fe/node_modules/
+be/node_modules/
+
+# Ignore environment variables
+.env
+fe/.env
+be/.env
+
+# Build output (React & Express)
+fe/build/
+be/dist/
+
+# Logs
+*.log
+fe/npm-debug.log*
+be/npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
