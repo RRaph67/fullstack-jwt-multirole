@@ -4,8 +4,6 @@ backend-jwt/node_modules/
 
 # Ignore environment files
 .env
-fe/.env
-be/.env
 backend-jwt/.env
 frontend-jwt/.env
 
