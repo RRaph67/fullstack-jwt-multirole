@@ -1,20 +1,22 @@
 # Ignore node_modules di frontend dan backend
-fe/node_modules/
-be/node_modules/
+frontend-jwt/node_modules/
+backend-jwt/node_modules/
 
-# Ignore environment variables
+# Ignore environment files
 .env
 fe/.env
 be/.env
+backend-jwt/.env
+frontend-jwt/.env
 
 # Build output (React & Express)
-fe/build/
-be/dist/
+frontend-jwt/build/
+backend-jwt/dist/
 
 # Logs
 *.log
-fe/npm-debug.log*
-be/npm-debug.log*
+frontend-jwt/npm-debug.log*
+backend-jwt/npm-debug.log*
 
 # OS files
 .DS_Store
