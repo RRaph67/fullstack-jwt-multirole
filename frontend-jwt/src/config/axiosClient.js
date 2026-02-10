@@ -1,0 +1,21 @@
+import React from 'react'
+import axios from 'axios'
+
+const axiosClient = axios.create({
+    baseURL: 'http://localhost:5000',
+    headers: { 'Content-Type': 'application/json' },
+    withCredentials:true
+})
+
+export default axiosClient
+
+
+// import React from 'react'
+// import axios from 'axios'
+
+// const axiosClient = axios.create({
+//     baseURL: 'http://localhost:5000',
+//     headers: { 'Content-Type': 'application/json' },
+//     withCredentials:true
+// })
+// export default axiosClient
